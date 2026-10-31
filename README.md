@@ -1,5 +1,5 @@
-# 你好，我是 94cp 👋
+# Hi, I'm 94cp 👋
 
-移动端开发者，专注 Android、iOS、Flutter 与 React Native。
+Mobile developer working with Android, iOS, Flutter, and React Native.
 
 [heypeng94@gmail.com](mailto:heypeng94@gmail.com)
